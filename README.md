@@ -1,2 +1,2 @@
 # my blog
-https://www.ramirolopezcento.tech
+https://ramiro-blog-two.vercel.app
